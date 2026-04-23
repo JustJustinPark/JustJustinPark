@@ -6,7 +6,7 @@
 <br>
 🌱 tutor, tour guide, small business owner, musician, volunteer<br>
 🗣️ English, Cantonese, Japanese, Korean, Mandarin, Portuguese, Spanish, Taishanese<br>
-📖 currently reading: *Cool Gray City of Love* by Gary Kamiya<br>
+📖 currently reading: *The Day of the Triffids* by John Wyndham<br>
 <br>
 📫 connect with me on [LinkedIn](https://www.linkedin.com/in/justinpark2000/)<br>
 🌐 check out [my website](justjustinpark.github.io) to learn more<br>
